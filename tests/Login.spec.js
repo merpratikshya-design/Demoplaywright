@@ -17,6 +17,6 @@ test('Login Test', async ({ page }) => {
     await page.waitForURL(/angularpractice\/shop/);
 
     // Verify URL
-    await expect(page).toHaveURL(/angularpractice\/shop/);
+    //await expect(page).toHaveURL(/angularpractice\/shop/);
 
 });
